@@ -1,38 +1,26 @@
 [
   {
-    "sport": "football",
+    "sport": "tennis",
     "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-01T01:16:02Z",
-    "awayTeam": "Carolina Panthers",
-    "homeTeam": "Tampa Bay Buccaneers",
-    "awayOdds": "-110",
-    "homeOdds": "+12500",
-    "favTeam": "Carolina Panthers",
-    "leadML": -110,
-    "gap": 18
-  },
-  {
-    "sport": "hockey",
-    "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-01T02:40:00Z",
-    "awayTeam": "Montr\u00e9al Canadiens",
-    "homeTeam": "Utah Mammoth",
-    "awayOdds": "-143",
-    "homeOdds": "+112",
-    "favTeam": "Montr\u00e9al Canadiens",
-    "leadML": -143,
-    "gap": 18
+    "gameDate": "2026-12-01T06:10:52.840544+00:00",
+    "awayTeam": "Adrian Mannarino",
+    "homeTeam": "Alexander Shevchenko",
+    "awayOdds": "-140",
+    "homeOdds": "+115",
+    "favTeam": "Adrian Mannarino",
+    "leadML": -140,
+    "gap": 15
   },
   {
     "sport": "basketball",
     "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-01T03:09:53Z",
-    "awayTeam": "New Orleans Pelicans",
-    "homeTeam": "Sacramento Kings",
-    "awayOdds": "-333",
-    "homeOdds": "+245",
-    "favTeam": "New Orleans Pelicans",
-    "leadML": -333,
-    "gap": 18
+    "gameDate": "2026-12-01T05:55:52.840544+00:00",
+    "awayTeam": "Golden State Warriors",
+    "homeTeam": "Cleveland Cavaliers",
+    "awayOdds": "+185",
+    "homeOdds": "-220",
+    "favTeam": "Cleveland Cavaliers",
+    "leadML": -220,
+    "gap": 22
   }
 ]
