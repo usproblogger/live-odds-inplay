@@ -1,14 +1,26 @@
 [
   {
-    "sport": "soccer",
+    "sport": "tennis",
     "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-01T08:00:00Z",
-    "awayTeam": "Bangladesh",
-    "homeTeam": "South Africa",
-    "awayOdds": "+350",
-    "homeOdds": "-556",
-    "favTeam": "South Africa",
-    "leadML": -556,
-    "gap": 18
+    "gameDate": "2026-12-01T11:11:08.613716+00:00",
+    "awayTeam": "Adrian Mannarino",
+    "homeTeam": "Alexander Shevchenko",
+    "awayOdds": "-140",
+    "homeOdds": "+115",
+    "favTeam": "Adrian Mannarino",
+    "leadML": -140,
+    "gap": 15
+  },
+  {
+    "sport": "basketball",
+    "status": "\ud83d\udd34 LIVE IN-PLAY",
+    "gameDate": "2026-12-01T10:56:08.613716+00:00",
+    "awayTeam": "Golden State Warriors",
+    "homeTeam": "Cleveland Cavaliers",
+    "awayOdds": "+185",
+    "homeOdds": "-220",
+    "favTeam": "Cleveland Cavaliers",
+    "leadML": -220,
+    "gap": 22
   }
 ]
