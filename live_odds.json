@@ -1,26 +1,62 @@
 [
   {
-    "sport": "tennis",
+    "sport": "basketball",
     "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-01T13:22:35.971309+00:00",
-    "awayTeam": "Adrian Mannarino",
-    "homeTeam": "Alexander Shevchenko",
-    "awayOdds": "-140",
-    "homeOdds": "+115",
-    "favTeam": "Adrian Mannarino",
-    "leadML": -140,
-    "gap": 15
+    "gameDate": "2026-12-01T16:00:00Z",
+    "awayTeam": "Southern Indiana Screaming Eagles",
+    "homeTeam": "West Georgia Wolves",
+    "awayOdds": "+138",
+    "homeOdds": "-159",
+    "favTeam": "West Georgia Wolves",
+    "leadML": -159,
+    "gap": 18
   },
   {
     "sport": "basketball",
     "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-01T13:07:35.971309+00:00",
-    "awayTeam": "Golden State Warriors",
-    "homeTeam": "Cleveland Cavaliers",
-    "awayOdds": "+185",
-    "homeOdds": "-220",
-    "favTeam": "Cleveland Cavaliers",
-    "leadML": -220,
-    "gap": 22
+    "gameDate": "2026-12-01T16:00:00Z",
+    "awayTeam": "Villanova Wildcats",
+    "homeTeam": "Temple Owls",
+    "awayOdds": "-333",
+    "homeOdds": "+225",
+    "favTeam": "Villanova Wildcats",
+    "leadML": -333,
+    "gap": 18
+  },
+  {
+    "sport": "hockey",
+    "status": "\u23f3 Starting in 22m",
+    "gameDate": "2026-12-01T16:30:00Z",
+    "awayTeam": "HPK",
+    "homeTeam": "Jukurit",
+    "awayOdds": "+155",
+    "homeOdds": "-192",
+    "favTeam": "Jukurit",
+    "leadML": -192,
+    "gap": 18
+  },
+  {
+    "sport": "soccer",
+    "status": "\u23f3 Starting in 52m",
+    "gameDate": "2026-12-01T17:00:00Z",
+    "awayTeam": "1. FC K\u00f6ln",
+    "homeTeam": "Holstein Kiel",
+    "awayOdds": "-133",
+    "homeOdds": "+330",
+    "favTeam": "1. FC K\u00f6ln",
+    "leadML": -133,
+    "gap": 18
+  },
+  {
+    "sport": "soccer",
+    "status": "\u23f3 Starting in 52m",
+    "gameDate": "2026-12-01T17:00:00Z",
+    "awayTeam": "Dynamo Dresden",
+    "homeTeam": "VfB Stuttgart",
+    "awayOdds": "+900",
+    "homeOdds": "-455",
+    "favTeam": "VfB Stuttgart",
+    "leadML": -455,
+    "gap": 18
   }
 ]
