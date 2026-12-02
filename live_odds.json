@@ -5,22 +5,10 @@
     "gameDate": "2026-12-02T08:15:00Z",
     "awayTeam": "England",
     "homeTeam": "Australia",
-    "awayOdds": "+104",
-    "homeOdds": "-128",
+    "awayOdds": "+410",
+    "homeOdds": "-588",
     "favTeam": "Australia",
-    "leadML": -128,
-    "gap": 18
-  },
-  {
-    "sport": "basketball",
-    "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-02T08:30:00Z",
-    "awayTeam": "S.E. Melbourne Phoenix",
-    "homeTeam": "Adelaide 36ers",
-    "awayOdds": "+120",
-    "homeOdds": "-154",
-    "favTeam": "Adelaide 36ers",
-    "leadML": -154,
+    "leadML": -588,
     "gap": 18
   }
 ]
