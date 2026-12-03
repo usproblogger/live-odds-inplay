@@ -1,26 +1,26 @@
 [
   {
-    "sport": "tennis",
+    "sport": "soccer",
     "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-03T11:39:56.143159+00:00",
-    "awayTeam": "Adrian Mannarino",
-    "homeTeam": "Alexander Shevchenko",
-    "awayOdds": "-140",
-    "homeOdds": "+115",
-    "favTeam": "Adrian Mannarino",
-    "leadML": -140,
-    "gap": 15
+    "gameDate": "2026-12-03T14:40:00Z",
+    "awayTeam": "Al-Ettifaq",
+    "homeTeam": "Al-Shabab",
+    "awayOdds": "+260",
+    "homeOdds": "-137",
+    "favTeam": "Al-Shabab",
+    "leadML": -137,
+    "gap": 18
   },
   {
-    "sport": "basketball",
-    "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-03T11:24:56.143159+00:00",
-    "awayTeam": "Golden State Warriors",
-    "homeTeam": "Cleveland Cavaliers",
-    "awayOdds": "+185",
-    "homeOdds": "-220",
-    "favTeam": "Cleveland Cavaliers",
-    "leadML": -220,
-    "gap": 22
+    "sport": "soccer",
+    "status": "\u23f3 Starting in 2m",
+    "gameDate": "2026-12-03T14:47:00Z",
+    "awayTeam": "Abha Club",
+    "homeTeam": "Al-Taawoun",
+    "awayOdds": "+310",
+    "homeOdds": "-130",
+    "favTeam": "Al-Taawoun",
+    "leadML": -130,
+    "gap": 18
   }
 ]
