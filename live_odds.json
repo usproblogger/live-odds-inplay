@@ -1,14 +1,14 @@
 [
   {
-    "sport": "soccer",
-    "status": "\u23f3 Starting in 52m",
-    "gameDate": "2026-12-03T08:00:00Z",
-    "awayTeam": "Riku Kitani",
-    "homeTeam": "Kai Watanabe",
-    "awayOdds": "+300",
-    "homeOdds": "-323",
-    "favTeam": "Kai Watanabe",
-    "leadML": -323,
+    "sport": "basketball",
+    "status": "\ud83d\udd34 LIVE IN-PLAY",
+    "gameDate": "2026-12-03T09:00:00Z",
+    "awayTeam": "Perth Wildcats",
+    "homeTeam": "Brisbane Bullets",
+    "awayOdds": "-345",
+    "homeOdds": "+250",
+    "favTeam": "Perth Wildcats",
+    "leadML": -345,
     "gap": 18
   }
 ]
