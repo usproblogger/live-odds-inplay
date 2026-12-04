@@ -1,38 +1,26 @@
 [
   {
-    "sport": "basketball",
-    "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-04T08:30:00Z",
-    "awayTeam": "Sydney Kings",
-    "homeTeam": "Illawarra Hawks",
-    "awayOdds": "+1200",
-    "homeOdds": "-5000",
-    "favTeam": "Illawarra Hawks",
-    "leadML": -5000,
-    "gap": 18
-  },
-  {
     "sport": "soccer",
     "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-04T09:30:00Z",
-    "awayTeam": "Kawasaki Frontale",
-    "homeTeam": "FC Tokyo",
-    "awayOdds": "+1054",
-    "homeOdds": "-303",
-    "favTeam": "FC Tokyo",
-    "leadML": -303,
-    "gap": 18
-  },
-  {
-    "sport": "soccer",
-    "status": "\u23f3 Starting in 58m",
     "gameDate": "2026-12-04T11:30:00Z",
     "awayTeam": "Bangladesh",
     "homeTeam": "South Africa",
-    "awayOdds": "+500",
-    "homeOdds": "-833",
+    "awayOdds": "+240",
+    "homeOdds": "-333",
     "favTeam": "South Africa",
-    "leadML": -833,
+    "leadML": -333,
+    "gap": 18
+  },
+  {
+    "sport": "soccer",
+    "status": "\u23f3 Starting in 57m",
+    "gameDate": "2026-12-04T12:40:00Z",
+    "awayTeam": "Al-Kholood",
+    "homeTeam": "Neom",
+    "awayOdds": "+350",
+    "homeOdds": "-154",
+    "favTeam": "Neom",
+    "leadML": -154,
     "gap": 18
   }
 ]
