@@ -1,62 +1,14 @@
 [
   {
-    "sport": "hockey",
-    "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-04T03:08:44Z",
-    "awayTeam": "Dallas Stars",
-    "homeTeam": "Seattle Kraken",
-    "awayOdds": "+240",
-    "homeOdds": "-333",
-    "favTeam": "Seattle Kraken",
-    "leadML": -333,
-    "gap": 18
-  },
-  {
-    "sport": "hockey",
-    "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-04T03:08:47Z",
-    "awayTeam": "Utah Mammoth",
-    "homeTeam": "Vegas Golden Knights",
-    "awayOdds": "+1800",
-    "homeOdds": "-5000",
-    "favTeam": "Vegas Golden Knights",
-    "leadML": -5000,
-    "gap": 18
-  },
-  {
-    "sport": "hockey",
-    "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-04T03:09:03Z",
-    "awayTeam": "Minnesota Wild",
-    "homeTeam": "Los Angeles Kings",
-    "awayOdds": "-400",
-    "homeOdds": "+280",
-    "favTeam": "Minnesota Wild",
-    "leadML": -400,
-    "gap": 18
-  },
-  {
     "sport": "basketball",
-    "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-04T03:12:00Z",
-    "awayTeam": "Utah Jazz",
-    "homeTeam": "Portland Trail Blazers",
-    "awayOdds": "+3500",
-    "homeOdds": "-110",
-    "favTeam": "Portland Trail Blazers",
-    "leadML": -110,
-    "gap": 18
-  },
-  {
-    "sport": "basketball",
-    "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-04T03:30:00Z",
-    "awayTeam": "Cal Baptist Lancers",
-    "homeTeam": "UC San Diego Tritons",
-    "awayOdds": "-5000",
-    "homeOdds": "+1200",
-    "favTeam": "Cal Baptist Lancers",
-    "leadML": -5000,
+    "status": "\u23f3 Starting in 3m",
+    "gameDate": "2026-12-04T06:36:00Z",
+    "awayTeam": "Melbourne United",
+    "homeTeam": "New Zealand Breakers",
+    "awayOdds": "-185",
+    "homeOdds": "+150",
+    "favTeam": "Melbourne United",
+    "leadML": -185,
     "gap": 18
   }
 ]
