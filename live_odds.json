@@ -1,14 +1,26 @@
 [
   {
     "sport": "basketball",
-    "status": "\u23f3 Starting in 3m",
-    "gameDate": "2026-12-04T06:36:00Z",
+    "status": "\ud83d\udd34 LIVE IN-PLAY",
+    "gameDate": "2026-12-04T06:30:00Z",
     "awayTeam": "Melbourne United",
     "homeTeam": "New Zealand Breakers",
-    "awayOdds": "-185",
-    "homeOdds": "+150",
+    "awayOdds": "-3333",
+    "homeOdds": "+1000",
     "favTeam": "Melbourne United",
-    "leadML": -185,
+    "leadML": -3333,
+    "gap": 18
+  },
+  {
+    "sport": "basketball",
+    "status": "\u23f3 Starting in 25m",
+    "gameDate": "2026-12-04T08:36:00Z",
+    "awayTeam": "Sydney Kings",
+    "homeTeam": "Illawarra Hawks",
+    "awayOdds": "-145",
+    "homeOdds": "+117",
+    "favTeam": "Sydney Kings",
+    "leadML": -145,
     "gap": 18
   }
 ]
