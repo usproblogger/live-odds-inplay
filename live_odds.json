@@ -5,22 +5,34 @@
     "gameDate": "2026-12-04T11:30:00Z",
     "awayTeam": "Bangladesh",
     "homeTeam": "South Africa",
-    "awayOdds": "+240",
-    "homeOdds": "-333",
+    "awayOdds": "+145",
+    "homeOdds": "-185",
     "favTeam": "South Africa",
-    "leadML": -333,
+    "leadML": -185,
     "gap": 18
   },
   {
     "sport": "soccer",
-    "status": "\u23f3 Starting in 57m",
-    "gameDate": "2026-12-04T12:40:00Z",
+    "status": "\ud83d\udd34 LIVE IN-PLAY",
+    "gameDate": "2026-12-04T12:39:00Z",
     "awayTeam": "Al-Kholood",
     "homeTeam": "Neom",
-    "awayOdds": "+350",
-    "homeOdds": "-154",
+    "awayOdds": "+325",
+    "homeOdds": "-147",
     "favTeam": "Neom",
-    "leadML": -154,
+    "leadML": -147,
+    "gap": 18
+  },
+  {
+    "sport": "soccer",
+    "status": "\u23f3 Starting in 3m",
+    "gameDate": "2026-12-04T12:55:00Z",
+    "awayTeam": "Al-Ittihad",
+    "homeTeam": "Al-Khaleej",
+    "awayOdds": "-135",
+    "homeOdds": "+290",
+    "favTeam": "Al-Ittihad",
+    "leadML": -135,
     "gap": 18
   }
 ]
