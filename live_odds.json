@@ -5,10 +5,10 @@
     "gameDate": "2026-12-04T11:30:00Z",
     "awayTeam": "Bangladesh",
     "homeTeam": "South Africa",
-    "awayOdds": "+145",
-    "homeOdds": "-185",
+    "awayOdds": "+330",
+    "homeOdds": "-476",
     "favTeam": "South Africa",
-    "leadML": -185,
+    "leadML": -476,
     "gap": 18
   },
   {
@@ -17,22 +17,34 @@
     "gameDate": "2026-12-04T12:39:00Z",
     "awayTeam": "Al-Kholood",
     "homeTeam": "Neom",
-    "awayOdds": "+325",
-    "homeOdds": "-147",
-    "favTeam": "Neom",
-    "leadML": -147,
+    "awayOdds": "-2000",
+    "homeOdds": "+2400",
+    "favTeam": "Al-Kholood",
+    "leadML": -2000,
     "gap": 18
   },
   {
     "sport": "soccer",
-    "status": "\u23f3 Starting in 3m",
+    "status": "\ud83d\udd34 LIVE IN-PLAY",
     "gameDate": "2026-12-04T12:55:00Z",
     "awayTeam": "Al-Ittihad",
     "homeTeam": "Al-Khaleej",
-    "awayOdds": "-135",
-    "homeOdds": "+290",
+    "awayOdds": "+120",
+    "homeOdds": "+260",
     "favTeam": "Al-Ittihad",
-    "leadML": -135,
+    "leadML": 120,
+    "gap": 18
+  },
+  {
+    "sport": "soccer",
+    "status": "\u23f3 Starting in 48m",
+    "gameDate": "2026-12-04T15:00:00Z",
+    "awayTeam": "Charles Martin",
+    "homeTeam": "Vladyslav Sirenko",
+    "awayOdds": "+360",
+    "homeOdds": "-400",
+    "favTeam": "Vladyslav Sirenko",
+    "leadML": -400,
     "gap": 18
   }
 ]
