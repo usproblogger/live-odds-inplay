@@ -2,61 +2,25 @@
   {
     "sport": "soccer",
     "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-05T06:00:00Z",
-    "awayTeam": "Mito HollyHock",
-    "homeTeam": "Cerezo Osaka",
-    "awayOdds": "-192",
-    "homeOdds": "+912",
-    "favTeam": "Mito HollyHock",
-    "leadML": -192,
-    "gap": 18
-  },
-  {
-    "sport": "soccer",
-    "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-05T06:00:00Z",
-    "awayTeam": "Shimizu S Pulse",
-    "homeTeam": "V-Varen Nagasaki",
-    "awayOdds": "+3300",
-    "homeOdds": "+3300",
-    "favTeam": "V-Varen Nagasaki",
-    "leadML": 3300,
-    "gap": 18
-  },
-  {
-    "sport": "basketball",
-    "status": "\ud83d\udd34 LIVE IN-PLAY",
-    "gameDate": "2026-12-05T06:30:00Z",
-    "awayTeam": "S.E. Melbourne Phoenix",
-    "homeTeam": "Cairns Taipans",
-    "awayOdds": "-227",
-    "homeOdds": "+175",
-    "favTeam": "S.E. Melbourne Phoenix",
-    "leadML": -227,
-    "gap": 18
-  },
-  {
-    "sport": "basketball",
-    "status": "\u23f3 Starting in 31m",
-    "gameDate": "2026-12-05T08:30:00Z",
-    "awayTeam": "Tasmania JackJumpers",
-    "homeTeam": "Adelaide 36ers",
-    "awayOdds": "+128",
-    "homeOdds": "-159",
-    "favTeam": "Adelaide 36ers",
-    "leadML": -159,
-    "gap": 18
-  },
-  {
-    "sport": "soccer",
-    "status": "\u23f3 Starting in 41m",
     "gameDate": "2026-12-05T08:40:00Z",
     "awayTeam": "Perth Glory",
     "homeTeam": "Western Sydney Wanderers",
-    "awayOdds": "+442",
+    "awayOdds": "+437",
     "homeOdds": "-179",
     "favTeam": "Western Sydney Wanderers",
     "leadML": -179,
+    "gap": 18
+  },
+  {
+    "sport": "basketball",
+    "status": "\ud83d\udd34 LIVE IN-PLAY",
+    "gameDate": "2026-12-05T08:46:00Z",
+    "awayTeam": "Tasmania JackJumpers",
+    "homeTeam": "Adelaide 36ers",
+    "awayOdds": "+148",
+    "homeOdds": "-213",
+    "favTeam": "Adelaide 36ers",
+    "leadML": -213,
     "gap": 18
   }
 ]
