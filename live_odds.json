@@ -5,10 +5,10 @@
     "gameDate": "2026-12-05T08:40:00Z",
     "awayTeam": "Perth Glory",
     "homeTeam": "Western Sydney Wanderers",
-    "awayOdds": "+437",
-    "homeOdds": "-179",
+    "awayOdds": "+409",
+    "homeOdds": "-112",
     "favTeam": "Western Sydney Wanderers",
-    "leadML": -179,
+    "leadML": -112,
     "gap": 18
   },
   {
@@ -17,10 +17,34 @@
     "gameDate": "2026-12-05T08:46:00Z",
     "awayTeam": "Tasmania JackJumpers",
     "homeTeam": "Adelaide 36ers",
-    "awayOdds": "+148",
-    "homeOdds": "-213",
-    "favTeam": "Adelaide 36ers",
-    "leadML": -213,
+    "awayOdds": "-130",
+    "homeOdds": "-108",
+    "favTeam": "Tasmania JackJumpers",
+    "leadML": -130,
+    "gap": 18
+  },
+  {
+    "sport": "soccer",
+    "status": "\u23f3 Starting in 12m",
+    "gameDate": "2026-12-05T10:00:00Z",
+    "awayTeam": "Gazovik Orenburg",
+    "homeTeam": "FC Akron Tolyatti",
+    "awayOdds": "+193",
+    "homeOdds": "+161",
+    "favTeam": "FC Akron Tolyatti",
+    "leadML": 161,
+    "gap": 18
+  },
+  {
+    "sport": "soccer",
+    "status": "\u23f3 Starting in 42m",
+    "gameDate": "2026-12-05T10:30:00Z",
+    "awayTeam": "Gazi\u015fehir Gaziantep",
+    "homeTeam": "Torku Konyaspor",
+    "awayOdds": "+265",
+    "homeOdds": "-103",
+    "favTeam": "Torku Konyaspor",
+    "leadML": -103,
     "gap": 18
   }
 ]
